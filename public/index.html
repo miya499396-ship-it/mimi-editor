@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>mimi-editor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- メニューバー -->
+  <div id="menu-bar">
+    <div class="title">mimi-editor</div>
+    <div class="menu-buttons">
+      <button id="toggle-view">1画面 / 2画面</button>
+    </div>
+  </div>
+
+  <!-- ワークスペース -->
+  <div id="workspace">
+    <div id="editor-window">
+      <div id="window-header">作業ウインドウ</div>
+
+      <div id="window-content">
+        <div id="body-area">本文</div>
+        <div id="divider"></div>
+        <div id="plot-area">プロット</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ステータスバー -->
+  <div id="status-bar">
+    状態表示
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
